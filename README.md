@@ -15,7 +15,7 @@ included.
 nabi add sparse
 ```
 
-Needs Nabi 0.1.2 or later.
+Needs Nabi 0.2 or later.
 
 ## Usage
 
